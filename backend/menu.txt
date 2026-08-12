@@ -1,0 +1,56 @@
+Lahori Masala Pizza (Small),450,25
+Lahori Masala Pizza (Medium),750,20
+Lahori Masala Pizza (Large),1100,15
+Desi Tikka Inferno Pizza (Small),480,25
+Desi Tikka Inferno Pizza (Medium),800,20
+Desi Tikka Inferno Pizza (Large),1150,15
+Smoky BBQ Mozzarella Pizza (Small),500,25
+Smoky BBQ Mozzarella Pizza (Medium),850,20
+Smoky BBQ Mozzarella Pizza (Large),1200,15
+Peri Peri Volcano Pizza (Small),470,25
+Peri Peri Volcano Pizza (Medium),780,20
+Peri Peri Volcano Pizza (Large),1120,15
+Creamy Afghani Chicken Pizza (Small),490,25
+Creamy Afghani Chicken Pizza (Medium),820,20
+Creamy Afghani Chicken Pizza (Large),1180,15
+Karachi Street Seekh Pizza (Small),460,25
+Karachi Street Seekh Pizza (Medium),770,20
+Karachi Street Seekh Pizza (Large),1100,15
+Four Cheese Velvet Pizza (Small),510,20
+Four Cheese Velvet Pizza (Medium),870,18
+Four Cheese Velvet Pizza (Large),1250,12
+Truffle Mushroom Royale Pizza (Small),530,20
+Truffle Mushroom Royale Pizza (Medium),900,18
+Truffle Mushroom Royale Pizza (Large),1300,12
+Tandoori Malai Boti Pizza (Small),480,25
+Tandoori Malai Boti Pizza (Medium),810,20
+Tandoori Malai Boti Pizza (Large),1150,15
+Golden Corn & Jalapeño Pizza (Small),440,25
+Golden Corn & Jalapeño Pizza (Medium),740,20
+Golden Corn & Jalapeño Pizza (Large),1080,15
+Classic Zinger Burger,390,30
+Double Zinger Tower Burger,550,25
+Crispy Afghani Chicken Burger,420,30
+Smoky BBQ Chicken Burger,480,25
+Peri Peri Fiesta Burger,450,28
+Desi Smash Beef Burger,520,25
+Double Patty Angrezi Beef Burger,680,20
+Black Pepper Karak Beef Burger,580,22
+Crinkle Cut Classic Fries,180,40
+Masala Bomb Fries,220,35
+Loaded Cheese Fries,280,30
+Crispy Parmesan Fries,260,30
+Chilli Garlic Twister Wrap,380,30
+Smoky Tikka Sensation Wrap,420,28
+Afghani Malai Wrap,400,28
+Zinger Crunch Wrap,360,30
+Desi BBQ Wrap,390,28
+Mango Bliss Shake,250,35
+Oreo Dream Shake,280,32
+Strawberry Cloud Shake,260,35
+Salted Caramel Shake,270,30
+Choco Lava Thick Shake,300,28
+Fresh Lemon Mint Cooler,150,40
+Classic Mojito Mocktail,200,35
+Molten Choco Lava Cake,320,25
+New York Cheesecake Slice,280,22
